@@ -1,0 +1,50 @@
+﻿@model IEnumerable<FAE.Models.ViewModels.UsuarioListaVM>
+
+
+@{
+    ViewBag.Title = "Lista de Usuarios";
+}
+
+<h2 class="mb-3">Lista de Usuarios</h2>
+
+<p>
+    @Html.ActionLink("Crear Usuario", "Create", null, new { @class = "btn btn-primary" })
+</p>
+
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>Identificación</th>
+            <th>Nombres</th>
+            <th>Cumple Años</th>
+            <th>Activo Desde</th>
+            <th>Teléfono</th>
+            <th>Email</th>
+            <th>Dirección</th>
+            <th>Rol</th>
+            <th>Estado</th>
+            <th style="width:180px">Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var u in Model)
+        {
+            <tr>
+                <td>@u.Identificacion</td>
+                <td>@u.Nombres</td>
+                <td>@u.FechaNacimiento.ToString("dd/MM/yyyy")</td>
+                <td>@u.FechaRegistro.ToString("dd/MM/yyyy")</td>
+                <td>@u.Telefono</td>
+                <td>@u.Email</td>
+                <td>@u.Direccion</td>
+                <td>@u.TipoUsuario</td>
+                <td>@u.Estado</td>
+                <td>
+                    @Html.ActionLink("Editar", "Edit", new { id = u.Identificacion }, new { @class = "btn btn-sm btn-warning" })
+                    @Html.ActionLink("Detalle", "Details", new { id = u.Identificacion }, new { @class = "btn btn-sm btn-info" })
+                    @Html.ActionLink("Eliminar", "Delete", new { id = u.Identificacion }, new { @class = "btn btn-sm btn-danger" })
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

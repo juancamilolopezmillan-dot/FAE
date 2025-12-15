@@ -1,0 +1,60 @@
+﻿@model FAE.Models.Usuarios
+
+@{
+    ViewBag.Title = "Eliminar Usuario";
+}
+
+<h2>Eliminar Usuario</h2>
+
+<h3 class="text-danger">¿Está seguro que desea eliminar este usuario?</h3>
+
+<div>
+    <h4>Datos del Usuario</h4>
+    <hr />
+
+    <dl class="dl-horizontal">
+
+        <dt>@Html.DisplayNameFor(model => model.Identificacion)</dt>
+        <dd>@Html.DisplayFor(model => model.Identificacion)</dd>
+
+        <dt>@Html.DisplayNameFor(model => model.Nombres)</dt>
+        <dd>@Html.DisplayFor(model => model.Nombres)</dd>
+
+        <dt>@Html.DisplayNameFor(model => model.FechaNacimiento)</dt>
+        <dd>@Html.DisplayFor(model => model.FechaNacimiento)</dd>
+
+        <dt>@Html.DisplayNameFor(model => model.FechaRegistro)</dt>
+        <dd>@Html.DisplayFor(model => model.FechaRegistro)</dd>
+
+        <dt>@Html.DisplayNameFor(model => model.Telefono)</dt>
+        <dd>@Html.DisplayFor(model => model.Telefono)</dd>
+
+        <dt>@Html.DisplayNameFor(model => model.Email)</dt>
+        <dd>@Html.DisplayFor(model => model.Email)</dd>
+
+        <dt>@Html.DisplayNameFor(model => model.Estado)</dt>
+        <dd>@Html.DisplayFor(model => model.Estado)</dd>
+
+        <dt>Dirección</dt>
+        <dd>
+            @(Model.Direcciones != null ? Model.Direcciones.Direccion : "Sin dirección")
+        </dd>
+
+        <dt>Rol</dt>
+        <dd>
+            @(Model.Roles != null ? Model.Roles.TipoUsuario : "Sin rol")
+        </dd>
+
+    </dl>
+
+    @using (Html.BeginForm())
+    {
+        @Html.AntiForgeryToken()
+        @Html.HiddenFor(model => model.IdUsuario)
+
+        <div class="form-actions no-color">
+            <input type="submit" value="Eliminar" class="btn btn-danger" />
+            @Html.ActionLink("Cancelar", "Index", null, new { @class = "btn btn-default" })
+        </div>
+    }
+</div>

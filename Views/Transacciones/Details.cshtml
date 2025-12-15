@@ -1,0 +1,58 @@
+﻿@model FAE.Models.Transacciones
+
+@{
+    ViewBag.Title = "Details";
+}
+
+<h2>Details</h2>
+
+<div>
+    <h4>Transacciones</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.FechaInicioTransaccion)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.FechaInicioTransaccion)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.FechaFinTransaccion)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.FechaFinTransaccion)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.EstadoTransaccion)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.EstadoTransaccion)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.MotivoCierre)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.MotivoCierre)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Cotizaciones.Descripcion)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Cotizaciones.Descripcion)
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { id = Model.IdTransaccion }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>

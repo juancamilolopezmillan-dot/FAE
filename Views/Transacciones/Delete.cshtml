@@ -1,0 +1,64 @@
+﻿@model FAE.Models.Transacciones
+
+@{
+    ViewBag.Title = "Delete";
+}
+
+<h2>Delete</h2>
+
+<h3>Are you sure you want to delete this?</h3>
+<div>
+    <h4>Transacciones</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.FechaInicioTransaccion)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.FechaInicioTransaccion)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.FechaFinTransaccion)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.FechaFinTransaccion)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.EstadoTransaccion)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.EstadoTransaccion)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.MotivoCierre)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.MotivoCierre)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Cotizaciones.Descripcion)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Cotizaciones.Descripcion)
+        </dd>
+
+    </dl>
+
+    @using (Html.BeginForm()) {
+        @Html.AntiForgeryToken()
+
+        <div class="form-actions no-color">
+            <input type="submit" value="Delete" class="btn btn-default" /> |
+            @Html.ActionLink("Back to List", "Index")
+        </div>
+    }
+</div>

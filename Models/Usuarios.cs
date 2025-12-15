@@ -32,7 +32,7 @@ namespace FAE.Models
         public byte[] Clave { get; set; }
         public System.Guid Salt { get; set; }
         public int IdRol { get; set; }
-        public string Estado { get; set; }
+        public bool Estado { get; set; }
     
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]
         public virtual ICollection<Cotizaciones> Cotizaciones { get; set; }

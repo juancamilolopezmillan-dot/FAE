@@ -1,0 +1,57 @@
+﻿@model IEnumerable<FAE.Models.Transacciones>
+
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Index</h2>
+
+<p>
+    @Html.ActionLink("Create New", "Create")
+</p>
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.FechaInicioTransaccion)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.FechaFinTransaccion)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.EstadoTransaccion)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.MotivoCierre)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Cotizaciones.Descripcion)
+        </th>
+        <th></th>
+    </tr>
+
+@foreach (var item in Model) {
+    <tr>
+        <td>
+            @Html.DisplayFor(modelItem => item.FechaInicioTransaccion)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.FechaFinTransaccion)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.EstadoTransaccion)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.MotivoCierre)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Cotizaciones.Descripcion)
+        </td>
+        <td>
+            @Html.ActionLink("Edit", "Edit", new { id=item.IdTransaccion }) |
+            @Html.ActionLink("Details", "Details", new { id=item.IdTransaccion }) |
+            @Html.ActionLink("Delete", "Delete", new { id=item.IdTransaccion })
+        </td>
+    </tr>
+}
+
+</table>
