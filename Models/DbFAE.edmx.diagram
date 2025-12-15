@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="7f3aa8a62be248728800dbc0f90e31a1" Name="Diagram1">
+        <EntityTypeShape EntityType="DbFAEModel.Calificaciones" Width="1.5" PointX="9.75" PointY="4.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbFAEModel.Cotizaciones" Width="1.5" PointX="5.25" PointY="4.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbFAEModel.Direcciones" Width="1.5" PointX="0.75" PointY="4.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbFAEModel.Mensajes" Width="1.5" PointX="5.25" PointY="8.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbFAEModel.Publicaciones" Width="1.5" PointX="3" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbFAEModel.Roles" Width="1.5" PointX="0.75" PointY="2" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbFAEModel.sysdiagrams" Width="1.5" PointX="0.75" PointY="9.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbFAEModel.Transacciones" Width="1.5" PointX="7.5" PointY="4.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbFAEModel.Usuarios" Width="1.5" PointX="3" PointY="3.75" IsExpanded="true" />
+        <AssociationConnector Association="DbFAEModel.FK_Calificaciones_Transaccion" ManuallyRouted="false" />
+        <AssociationConnector Association="DbFAEModel.FK__Cotizacio__IdPub__47DBAE45" ManuallyRouted="false" />
+        <AssociationConnector Association="DbFAEModel.FK__Cotizacio__IdUsu__48CFD27E" ManuallyRouted="false" />
+        <AssociationConnector Association="DbFAEModel.Fk_Transacciones_Cotizacion" ManuallyRouted="false" />
+        <AssociationConnector Association="DbFAEModel.FK__Usuarios__IdDire__3F466844" ManuallyRouted="false" />
+        <AssociationConnector Association="DbFAEModel.FK__Mensajes__IdUsua__571DF1D5" ManuallyRouted="false" />
+        <AssociationConnector Association="DbFAEModel.FK__Usuarios__IdRol__403A8C7D" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
